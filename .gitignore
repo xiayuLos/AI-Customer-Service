@@ -1,0 +1,39 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# ---- Node / 前端 ----
+node_modules/
+dist/
+.vite/
+.vite-temp/
+*.local
+
+# ---- 运行时与日志 ----
+.runtime/
+logs/
+*.log
+
+# ---- 环境变量与密钥（真实配置不提交） ----
+.env
+.env.*
+!.env.example
+
+# ---- 归档 ----
+*.zip
+*.tar.gz
+
+# ---- IDE / 系统 ----
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
